@@ -1,8 +1,8 @@
 import { Grid, Card, CardContent, Typography } from "@mui/material";
 import GroupsIcon from "@mui/icons-material/Groups"; // 👥 Teams
 import GavelIcon from "@mui/icons-material/Gavel"; // ⚖️ Judges
-import MilitaryTechIcon from "@mui/icons-material/MilitaryTech"; // 🏅 Most Points
-import EmojiEventsIcon from "@mui/icons-material/EmojiEvents"; // 🏆 Most Awards
+import MilitaryTechIcon from "@mui/icons-material/MilitaryTech"; // 
+import EmojiEventsIcon from "@mui/icons-material/EmojiEvents"; // 
 import theme from "../../theme";
 
 export default function ContestHighlightPage() {
